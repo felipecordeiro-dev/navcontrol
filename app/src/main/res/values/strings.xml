@@ -1,3 +1,4 @@
 <resources>
     <string name="app_name">NavControl</string>
+    <string name="accessibility_service_description">Permite exibir o painel lateral de atalhos do NavControl e executar ações como controlar volume e bloquear a tela.</string>
 </resources>
